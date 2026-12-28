@@ -1,0 +1,7 @@
+<linker>
+  <!-- GameObject.CreatePrimitive(Sphere) in Boarding.cs needs these at runtime in stripped builds. -->
+  <assembly fullname="UnityEngine.PhysicsModule"><type fullname="UnityEngine.SphereCollider" preserve="all"/></assembly>
+  <assembly fullname="UnityEngine.CoreModule"><type fullname="UnityEngine.MeshFilter" preserve="all"/><type fullname="UnityEngine.MeshRenderer" preserve="all"/></assembly>
+  <!-- Radio.cs adds its AudioSource components from code. -->
+  <assembly fullname="UnityEngine.AudioModule"><type fullname="UnityEngine.AudioSource" preserve="all"/><type fullname="UnityEngine.AudioClip" preserve="all"/></assembly>
+</linker>

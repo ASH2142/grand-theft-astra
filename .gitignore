@@ -1,0 +1,36 @@
+# Unity
+asstra/Library/
+asstra/Logs/
+asstra/Temp/
+asstra/UserSettings/
+asstra/WebRelease/
+asstra/obj/
+*.csproj
+*.sln
+*.slnx
+# Песня не распространяется: без неё радио в игре выключено. Свой файл положите сюда же.
+asstra/Assets/MendeleevHero/Resources/Radio*
+asstra/Assets/MendeleevHero/Resources/Radio/
+# Сетка улицы весит около 290 МБ, её создаёт Tools/Mendeleevsk/Build Entrance
+asstra/Assets/Highway/Props/Улица.asset
+asstra/Assets/Highway/Props/Улица.asset.meta
+# Готовая сборка живёт в отдельном репозитории
+Pages/
+# Черновики, снимки и исходная фотография
+.DS_Store
+*.blend1
+*.mp4
+*.zip
+/*.png
+/*.jpg
+/Hero.*
+facework/
+Legacy/
+District/
+WebUI/
+V2/*.png
+!V2/Hero.png
+V2/log
+.claude/
+asstra/Data/
+Street/street.png

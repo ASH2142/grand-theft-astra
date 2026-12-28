@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#201821"><title>Grand Theft Astra</title>
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Grand Theft Astra">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="street.css"></head>
+<body><canvas id="game" tabindex="0"></canvas>
+<button id="resume">Щёлкните, чтобы управлять мышью</button>
+<div id="controls">
+<div id="look"></div><div id="stick"><i></i></div>
+<button id="jump">Прыжок</button><button id="run">Бег</button>
+<button id="gas">Газ</button><button id="reverse">Назад</button><button id="brake">Тормоз</button>
+<button id="action">Сесть</button><output id="speed"></output><button id="radio">♪ Радио</button><button id="full" aria-label="На весь экран">⛶</button>
+</div>
+<section id="splash"><div><small>МЕНДЕЛЕЕВСК &nbsp; / &nbsp; 55°52′ С. Ш.</small>
+<h1>Grand Theft Astra</h1><p id="status">Подготовка игры…</p>
+<progress max="1" value="0"></progress><button id="start" hidden>Играть</button><p id="help"></p><p id="map">Карта города: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">участники OpenStreetMap</a></p></div></section>
+<script src="street.js"></script>
+<script src="Build/{{{ LOADER_FILENAME }}}" onerror="failed('Не удалось загрузить игру. Проверьте соединение.')"></script>
+<script>
+if(window.createUnityInstance)boot({
+ dataUrl:"Build/{{{ DATA_FILENAME }}}",frameworkUrl:"Build/{{{ FRAMEWORK_FILENAME }}}",codeUrl:"Build/{{{ CODE_FILENAME }}}",
+ streamingAssetsUrl:"StreamingAssets",companyName:"Asstra",productName:"Grand Theft Astra",productVersion:"1.0",
+ devicePixelRatio:Math.min(window.devicePixelRatio||1,window.streetInput[8]?1.25:1.5)
+});
+</script></body></html>
